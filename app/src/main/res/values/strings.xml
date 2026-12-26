@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tarif Defteri</string>
+    <string name="app_tagline">Sıcak ve sade dijital yemek defterin</string>
+
+    <!-- Navigasyon -->
+    <string name="nav_discover">Keşfet</string>
+    <string name="nav_my_recipes">Defterim</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Giriş & Kayıt -->
+    <string name="login_title">Hoş Geldin</string>
+    <string name="login_subtitle">Tarif defterine ulaşmak için giriş yap</string>
+    <string name="register_title">Yeni Hesap Oluştur</string>
+    <string name="register_subtitle">Kendi tariflerini kaydet ve favorilerini sakla</string>
+    <string name="hint_fullname">Ad Soyad</string>
+    <string name="hint_email">E-posta Adresi</string>
+    <string name="hint_password">Şifre (en az 6 karakter)</string>
+    <string name="hint_password_confirm">Şifre Tekrar</string>
+    <string name="remember_me">Beni Hatırla</string>
+    <string name="btn_login">Giriş Yap</string>
+    <string name="btn_register">Kayıt Ol</string>
+    <string name="go_to_register">Hesabın yok mu? Kayıt Ol</string>
+    <string name="go_to_login">Zaten hesabın var mı? Giriş Yap</string>
+
+    <!-- Ana Ekran (Keşfet) -->
+    <string name="hint_search_recipe">Tarif ara (örn: Tavuk, Makarna, Kek)...</string>
+    <string name="btn_search">Ara</string>
+    <string name="btn_random_meal">Günün Tarifi</string>
+    <string name="label_category">Kategori Seçin</string>
+    <string name="empty_search_result">Aramanıza uygun tarif bulunamadı.</string>
+
+    <!-- Tarif Detay -->
+    <string name="section_ingredients">Malzemeler</string>
+    <string name="section_instructions">Hazırlanışı</string>
+    <string name="btn_share_recipe">Paylaş</string>
+    <string name="btn_watch_video">YouTube Videosu</string>
+    <string name="btn_add_favorite">Favorilere Ekle</string>
+    <string name="btn_remove_favorite">Favorilerden Çıkar</string>
+    <string name="btn_edit">Düzenle</string>
+    <string name="btn_delete">Sil</string>
+
+    <!-- Defterim & Ekle/Düzenle -->
+    <string name="tab_my_recipes">Kendi Tariflerim</string>
+    <string name="tab_favorites">Favorilerim</string>
+    <string name="title_add_recipe">Yeni Tarif Ekle</string>
+    <string name="title_edit_recipe">Tarifi Düzenle</string>
+    <string name="btn_save_recipe">Tarifi Kaydet</string>
+    <string name="btn_update_recipe">Değişiklikleri Kaydet</string>
+
+    <!-- Profil & Bildirim -->
+    <string name="profile_title">Profil ve Ayarlar</string>
+    <string name="label_daily_notification">Günlük Akşam Yemeği Hatırlatıcısı (18:00)</string>
+    <string name="label_dark_mode">Karanlık Mod (Gece Teması)</string>
+    <string name="label_default_category">Açılış Kategorisi (SharedPreferences)</string>
+    <string name="btn_test_notification">Örnek Bildirim Gönder</string>
+    <string name="btn_logout">Çıkış Yap</string>
+
+    <!-- Pişirme Zamanlayıcısı, Puanlama & Malzeme Listesi -->
+    <string name="section_timer">Pişirme Zamanlayıcısı</string>
+    <string name="btn_timer_start">Başlat</string>
+    <string name="btn_timer_pause">Duraklat</string>
+    <string name="btn_timer_reset">Sıfırla</string>
+    <string name="btn_copy_ingredients">Kopyala</string>
+    <string name="section_rating">Tarif Puanım</string>
+</resources>

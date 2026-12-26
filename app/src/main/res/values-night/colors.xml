@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karanlık Mod (Gece Modu) Sıcak Pastel Renk Paleti -->
+    <color name="bg_cream">#1A1615</color>
+    <color name="surface_white">#25201E</color>
+    <color name="surface_blush">#312A27</color>
+
+    <color name="primary_peach">#E09379</color>
+    <color name="primary_peach_dark">#F0B19B</color>
+    <color name="primary_peach_soft">#3E2C26</color>
+
+    <color name="secondary_sage">#8EB39E</color>
+    <color name="secondary_sage_dark">#B4D4C2</color>
+    <color name="secondary_sage_soft">#26362E</color>
+
+    <color name="accent_butter">#3E3529</color>
+
+    <!-- Karanlık Mod Tipografi ve Kenarlıklar -->
+    <color name="text_primary">#F5ECE8</color>
+    <color name="text_secondary">#C2B4AE</color>
+    <color name="text_hint">#8D7E78</color>
+    <color name="divider_soft">#3B332F</color>
+
+    <!-- Durum Renkleri -->
+    <color name="error_soft">#E58585</color>
+    <color name="error_soft_bg">#3D2626</color>
+    <color name="favorite_rose">#EC8A8A</color>
+    <color name="star_gold">#F2BD57</color>
+    <color name="white">#FFFFFF</color>
+</resources>

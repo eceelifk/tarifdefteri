@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft Pastel Ana Renk Paleti -->
+    <color name="bg_cream">#FDF8F5</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_blush">#FAF1EB</color>
+
+    <color name="primary_peach">#D4846A</color>
+    <color name="primary_peach_dark">#BA6C53</color>
+    <color name="primary_peach_soft">#F9E6DE</color>
+
+    <color name="secondary_sage">#82A391</color>
+    <color name="secondary_sage_dark">#668775</color>
+    <color name="secondary_sage_soft">#E7F1EB</color>
+
+    <color name="accent_butter">#F5E4CA</color>
+
+    <!-- Yumuşak Tipografi ve Kenarlıklar -->
+    <color name="text_primary">#3D312E</color>
+    <color name="text_secondary">#7C6D67</color>
+    <color name="text_hint">#B1A39D</color>
+    <color name="divider_soft">#EFE4DD</color>
+
+    <!-- Durum Renkleri -->
+    <color name="error_soft">#CF6B6B</color>
+    <color name="error_soft_bg">#FCEAEA</color>
+    <color name="favorite_rose">#DF7575</color>
+    <color name="star_gold">#E8A838</color>
+    <color name="white">#FFFFFF</color>
+</resources>
